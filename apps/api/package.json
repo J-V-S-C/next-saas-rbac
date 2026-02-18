@@ -1,0 +1,37 @@
+{
+  "name": "saas-api",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx watch --watch=src src/http/server.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/jwt": "^10.0.0",
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^5.2.5",
+    "@prisma/adapter-pg": "^7.4.0",
+    "@prisma/client": "^7.4.0",
+    "@saas/auth": "workspace:*",
+    "bcryptjs": "^3.0.3",
+    "fastify": "^5.7.4",
+    "fastify-plugin": "^5.1.0",
+    "fastify-type-provider-zod": "^6.1.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "@saas/eslint-config": "workspace:*",
+    "@saas/prettier": "workspace:*",
+    "@saas/tsconfig": "workspace:*",
+    "@types/node": "^25.2.3",
+    "dotenv": "^17.3.1",
+    "prisma": "^7.4.0",
+    "tsx": "^4.21.0"
+  },
+  "prettier": "@saas/prettier",
+  "eslintConfig": {
+    "extends": [
+      "@saas/eslint-config/node"
+    ]
+  }
+}

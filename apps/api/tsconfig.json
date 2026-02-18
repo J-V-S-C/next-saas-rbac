@@ -1,0 +1,10 @@
+{
+  "extends": "@saas/tsconfig/node.json",
+  "include": ["src/**/*", "./prisma.config.ts", "./types/*.d.ts"],
+  "compilerOptions": {
+    "lib": ["DOM"],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
